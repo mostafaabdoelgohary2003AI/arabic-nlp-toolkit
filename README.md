@@ -54,6 +54,8 @@ dialect benchmark: 24/24 correct (accuracy 100%)
 per-class: msa 6/6, egyptian 6/6, gulf 6/6, levantine 6/6
 ```
 
+Read this as a self-test, not an accuracy: the 24 sentences were hand-written for the marker lexicon (6 per class), so 100% shows the rules do what they were written to do. It says nothing about real dialect text, which will score lower.
+
 ## Honest scope
 
 - The dialect benchmark is **24 hand-written, unambiguous sentences** —
