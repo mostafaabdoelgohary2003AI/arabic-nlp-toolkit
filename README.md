@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" width="128" alt="arabic-nlp-toolkit logo"></p>
+
 # arabic-nlp-toolkit
 
 Preprocessing, language ID, dialect identification, keyword extraction and
